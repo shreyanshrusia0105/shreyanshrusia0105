@@ -45,7 +45,35 @@ I care about **clean data pipelines**, **self-serve analytics**, and **dashboard
 
 **🎯 Open To:** Data Analyst · Business Intelligence Engineer · Data Engineer · Full-Stack Developer roles
 
+<div align="center">
+
+| 📊 100,000+ | 🖥️ 5+ | ⚡ ~40% | 🚀 5+ |
+|:---:|:---:|:---:|:---:|
+| records processed per pipeline | live BI dashboards deployed | manual reporting time saved | production releases shipped |
+
+</div>
+
 ---
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b3d,100:4c1d95&height=2&width=1000" width="100%"/>
+</div>
+
+## 🟣 My Journey
+
+```mermaid
+timeline
+    title From Circuits to Dashboards
+    2022 : Began B.Tech in Electronics Engineering @ YCCE
+    2025 Jan : Web Development Intern @ Take It Ideas Innovative Solutions
+    2025 May : Graduated with Bachelor of Technology
+    2025 Jun : Data Analyst Trainee @ QSpiders Software Training Institute
+    Today : Building ETL pipelines, BI dashboards & data-driven products
+```
+
+<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1a0b3d,100:4c1d95&height=2&width=1000" width="100%"/>
+</div>
 
 ## 🟣 Tech Stack
 
@@ -91,6 +119,14 @@ I care about **clean data pipelines**, **self-serve analytics**, and **dashboard
 | **Excel Automation** | ⭐⭐⭐⭐ | Advanced formulas & pivot tables consolidating multi-source reporting |
 | **Computer Vision (CNN / YOLO)** | ⭐⭐⭐ | Transfer learning & data augmentation for image classification |
 | **Full-Stack Development** | ⭐⭐⭐⭐ | HTML5, CSS3, JavaScript, PHP within MVC architecture |
+
+</div>
+
+---
+
+<div align="center">
+
+### 💜 "I don't just query the data — I build the pipes it flows through."
 
 </div>
 
@@ -247,6 +283,18 @@ Delivered full-stack web features across a 16-month engagement in an Agile envir
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/shreyanshrusia0105/shreyanshrusia0105/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+</div>
+
+---
+
+## 🟣 Beyond the Resume
+
+<div align="center">
+
+| 🌐 | 🎓 | 🗣️ | 🧩 |
+|:---:|:---:|:---:|:---:|
+| Full-stack roots before pivoting into data | B.Tech Electronics Engineer by training | Fluent in English & Hindi (Professional) | Believes the best dashboards make themselves obsolete |
 
 </div>
 
